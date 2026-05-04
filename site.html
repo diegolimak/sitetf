@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tálita França · Advocacia</title>
+<meta name="description" content="Tálita França · Advocacia em Direito Civil e Saúde Suplementar. Atendimento humanizado, técnica rigorosa.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 92 92'><circle cx='46' cy='46' r='44' fill='%232E251D'/><text x='46' y='62' text-anchor='middle' font-family='Cormorant Garamond, serif' font-style='italic' font-size='56' font-weight='500' fill='%23FBF6EE'>Tf</text></svg>">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&family=Jost:wght@200;300;400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --cream:#FBF6EE; --sand:#F4ECE0; --pearl:#C9B89A;
+    --copper:#A47148; --copper-l:#C9A877;
+    --walnut:#7C6A55; --espresso:#2E251D;
+    --f-display:'Cormorant Garamond', serif;
+    --f-mark:'Cinzel', serif;
+    --f-text:'Jost', sans-serif;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{background:var(--cream);color:var(--espresso);font-family:var(--f-text);font-weight:300;-webkit-font-smoothing:antialiased;line-height:1.6}
+  img{max-width:100%;display:block}
+  a{color:inherit;text-decoration:none}
+
+  .container{max-width:1280px;margin:0 auto;padding:0 6vw}
+  .eyebrow{font-size:11px;letter-spacing:0.6em;text-transform:uppercase;color:var(--copper);padding-left:0.6em}
+  .h-display{font-family:var(--f-display);font-style:italic;font-weight:500;color:var(--espresso);line-height:1.05;letter-spacing:-0.01em}
+
+  /* NAV */
+  nav{position:fixed;top:0;left:0;right:0;z-index:50;background:rgba(251,246,238,0.92);backdrop-filter:blur(12px);border-bottom:0.5px solid #E8DDC9}
+  .nav-inner{display:flex;align-items:center;justify-content:space-between;padding:18px 6vw;max-width:1280px;margin:0 auto}
+  .nav-brand{display:flex;align-items:center;gap:14px}
+  .nav-brand svg{width:36px;height:36px}
+  .nav-brand .name{font-family:var(--f-mark);font-size:13px;letter-spacing:0.22em;text-transform:uppercase;padding-left:0.22em}
+  .nav-brand .sub{font-size:8px;letter-spacing:0.5em;text-transform:uppercase;color:var(--copper);padding-left:0.5em;margin-top:3px}
+  .nav-links{display:flex;gap:38px;align-items:center}
+  .nav-links a{font-size:11px;letter-spacing:0.32em;text-transform:uppercase;color:var(--walnut);transition:color .2s}
+  .nav-links a:hover{color:var(--copper)}
+  .nav-cta{padding:12px 22px;border:0.5px solid var(--espresso);font-size:10px;letter-spacing:0.32em;text-transform:uppercase;color:var(--espresso);transition:all .2s}
+  .nav-cta:hover{background:var(--espresso);color:var(--cream)}
+  .nav-toggle{display:none;background:none;border:0;font-size:22px;color:var(--espresso);cursor:pointer}
+  @media(max-width:880px){
+    .nav-links{display:none;position:absolute;top:100%;left:0;right:0;background:var(--cream);flex-direction:column;padding:30px 6vw;gap:24px;border-bottom:0.5px solid #E8DDC9}
+    .nav-links.open{display:flex}
+    .nav-links a{font-size:13px}
+    .nav-toggle{display:block}
+  }
+
+  /* HERO */
+  .hero{padding:160px 0 120px;position:relative;overflow:hidden}
+  .hero .ring{position:absolute;border-radius:50%;border:0.5px solid var(--copper);opacity:0.18;pointer-events:none}
+  .hero .ring.r1{width:880px;height:880px;top:-300px;right:-300px}
+  .hero .ring.r2{width:520px;height:520px;top:-100px;right:-100px;opacity:0.15}
+  .hero-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:80px;align-items:center;position:relative;z-index:1}
+  .hero h1{font-family:var(--f-display);font-style:italic;font-weight:500;font-size:clamp(44px,6vw,86px);line-height:1.04;color:var(--espresso);margin:30px 0}
+  .hero h1 em{color:var(--copper);font-style:italic}
+  .hero .lead{font-size:16px;color:var(--walnut);max-width:480px;line-height:1.7;margin-bottom:40px}
+  .hero-actions{display:flex;gap:14px;flex-wrap:wrap;align-items:center}
+  .btn-primary{padding:18px 32px;background:var(--espresso);color:var(--cream);font-size:11px;letter-spacing:0.4em;text-transform:uppercase;border:0.5px solid var(--espresso);transition:all .2s;cursor:pointer}
+  .btn-primary:hover{background:var(--copper);border-color:var(--copper)}
+  .btn-ghost{padding:18px 32px;color:var(--espresso);font-size:11px;letter-spacing:0.4em;text-transform:uppercase;border:0.5px solid var(--espresso);transition:all .2s;cursor:pointer;background:transparent}
+  .btn-ghost:hover{background:var(--espresso);color:var(--cream)}
+
+  .hero-photo{position:relative;aspect-ratio:4/5}
+  .hero-photo .frame-deco{position:absolute;inset:-20px -20px 20px 20px;border:0.5px solid var(--copper);opacity:0.6}
+  .hero-photo img{width:100%;height:100%;object-fit:cover;position:relative;z-index:1}
+  .hero-photo .badge{position:absolute;bottom:-30px;right:-30px;width:140px;height:140px;background:var(--cream);border-radius:50%;display:flex;align-items:center;justify-content:center;flex-direction:column;z-index:2;box-shadow:0 12px 30px -10px rgba(46,37,29,0.3);border:0.5px solid var(--pearl)}
+  .hero-photo .badge svg{width:46px;height:46px}
+  .hero-photo .badge span{font-family:var(--f-mark);font-size:8px;letter-spacing:0.3em;text-transform:uppercase;color:var(--copper);margin-top:6px}
+  @media(max-width:880px){
+    .hero{padding:120px 0 80px}
+    .hero-grid{grid-template-columns:1fr;gap:60px}
+    .hero-photo{max-width:380px;margin:0 auto;width:100%}
+    .hero-photo .badge{width:110px;height:110px;bottom:-20px;right:-15px}
+    .hero-photo .badge svg{width:34px;height:34px}
+  }
+
+  /* DIVIDER */
+  .divider{display:flex;align-items:center;justify-content:center;gap:18px;padding:60px 0;color:var(--copper)}
+  .divider .line{width:80px;height:0.5px;background:currentColor}
+  .divider .it{font-family:var(--f-display);font-style:italic;font-size:16px;color:var(--walnut)}
+
+  /* SECTION */
+  section{padding:100px 0}
+  .sec-head{text-align:center;margin-bottom:70px}
+  .sec-head h2{font-family:var(--f-display);font-style:italic;font-weight:500;font-size:clamp(36px,4.5vw,64px);color:var(--espresso);line-height:1.05;margin:24px 0 0}
+  .sec-head h2 em{color:var(--copper)}
+
+  /* AREAS */
+  .areas-grid{display:grid;grid-template-columns:1fr 1fr;gap:30px}
+  .area{background:var(--cream);padding:60px 50px;border:0.5px solid #E8DDC9;position:relative;transition:all .3s}
+  .area:hover{border-color:var(--copper);transform:translateY(-4px)}
+  .area .num{font-family:var(--f-display);font-style:italic;font-size:18px;color:var(--copper)}
+  .area h3{font-family:var(--f-display);font-style:italic;font-weight:500;font-size:34px;color:var(--espresso);margin:18px 0 22px;line-height:1.1}
+  .area p{font-size:15px;color:var(--walnut);line-height:1.7;margin-bottom:24px}
+  .area ul{list-style:none;display:flex;flex-direction:column;gap:10px}
+  .area ul li{font-size:13px;color:var(--espresso);padding-left:18px;position:relative}
+  .area ul li::before{content:"";position:absolute;left:0;top:8px;width:8px;height:0.5px;background:var(--copper)}
+  .area .more{display:inline-flex;align-items:center;gap:10px;margin-top:30px;font-size:10px;letter-spacing:0.4em;text-transform:uppercase;color:var(--copper);padding-left:0.4em}
+  @media(max-width:760px){.areas-grid{grid-template-columns:1fr}.area{padding:42px 30px}}
+
+  /* SOBRE */
+  .sobre{background:var(--sand)}
+  .sobre-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:80px;align-items:center}
+  .sobre-photo{position:relative;aspect-ratio:4/5}
+  .sobre-photo img{width:100%;height:100%;object-fit:cover}
+  .sobre-photo .frame-deco{position:absolute;inset:20px -20px -20px 20px;border:0.5px solid var(--copper);opacity:0.5;z-index:-1}
+  .sobre h2{font-family:var(--f-display);font-style:italic;font-weight:500;font-size:clamp(36px,4.5vw,60px);line-height:1.1;margin:24px 0 30px}
+  .sobre h2 em{color:var(--copper)}
+  .sobre p{font-size:15px;color:var(--walnut);line-height:1.85;margin-bottom:18px}
+  .sobre p:first-of-type::first-letter{font-family:var(--f-display);font-style:italic;font-size:56px;float:left;line-height:0.85;padding:6px 10px 0 0;color:var(--copper)}
+  .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:50px;padding-top:40px;border-top:0.5px solid var(--pearl)}
+  .stat .num{font-family:var(--f-display);font-style:italic;font-weight:500;font-size:48px;color:var(--copper);line-height:1}
+  .stat .label{font-size:10px;letter-spacing:0.32em;text-transform:uppercase;color:var(--walnut);margin-top:8px}
+  @media(max-width:880px){
+    .sobre-grid{grid-template-columns:1fr;gap:50px}
+    .sobre-photo{max-width:380px;margin:0 auto;width:100%}
+    .sobre p:first-of-type::first-letter{font-size:42px}
+  }
+
+  /* DEPOIMENTO */
+  .testi{background:var(--espresso);color:var(--cream);text-align:center;padding:120px 0}
+  .testi .quote-mark{font-family:var(--f-display);font-style:italic;font-size:120px;color:var(--copper);line-height:0.5;margin-bottom:20px}
+  .testi blockquote{font-family:var(--f-display);font-style:italic;font-weight:400;font-size:clamp(24px,3vw,38px);line-height:1.4;color:var(--cream);max-width:860px;margin:0 auto}
+  .testi blockquote em{color:var(--copper-l)}
+  .testi .who{margin-top:50px;display:flex;flex-direction:column;align-items:center;gap:10px}
+  .testi .who-line{width:50px;height:0.5px;background:var(--copper-l)}
+  .testi .who-name{font-family:var(--f-mark);font-size:11px;letter-spacing:0.4em;text-transform:uppercase;color:var(--cream);padding-left:0.4em}
+  .testi .who-role{font-size:10px;letter-spacing:0.32em;text-transform:uppercase;color:var(--copper-l)}
+
+  /* PROCESSO */
+  .processo-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:40px}
+  .step{padding:0;text-align:left}
+  .step .step-num{font-family:var(--f-mark);font-size:11px;letter-spacing:0.4em;color:var(--copper);padding-left:0.4em;text-transform:uppercase}
+  .step h4{font-family:var(--f-display);font-style:italic;font-weight:500;font-size:30px;color:var(--espresso);margin:14px 0 16px;line-height:1.1}
+  .step p{font-size:14px;color:var(--walnut);line-height:1.7}
+  .step .step-line{width:60px;height:0.5px;background:var(--copper);margin-top:20px}
+  @media(max-width:760px){.processo-grid{grid-template-columns:1fr;gap:36px}}
+
+  /* CONTATO */
+  .contato{background:var(--sand)}
+  .contato-grid{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:start}
+  .contato-info h2{font-family:var(--f-display);font-style:italic;font-weight:500;font-size:clamp(36px,4.5vw,60px);line-height:1.05;margin:24px 0 30px}
+  .contato-info h2 em{color:var(--copper)}
+  .contato-info p{font-size:15px;color:var(--walnut);line-height:1.7;margin-bottom:40px;max-width:480px}
+  .contato-list{list-style:none;display:flex;flex-direction:column;gap:24px}
+  .contato-list li{display:flex;flex-direction:column;gap:4px;padding:18px 0;border-bottom:0.5px solid var(--pearl)}
+  .contato-list .ll{font-size:9px;letter-spacing:0.4em;text-transform:uppercase;color:var(--copper);padding-left:0.4em}
+  .contato-list .vv{font-family:var(--f-display);font-style:italic;font-size:22px;color:var(--espresso)}
+
+  form{background:var(--cream);padding:50px 40px;border:0.5px solid #E8DDC9}
+  form .field{margin-bottom:24px}
+  form label{display:block;font-size:9px;letter-spacing:0.4em;text-transform:uppercase;color:var(--copper);padding-left:0.4em;margin-bottom:10px}
+  form input,form textarea{width:100%;padding:14px 0;background:transparent;border:0;border-bottom:0.5px solid var(--pearl);font-family:var(--f-text);font-size:14px;color:var(--espresso);outline:none;transition:border-color .2s}
+  form input:focus,form textarea:focus{border-bottom-color:var(--copper)}
+  form textarea{resize:vertical;min-height:90px}
+  form button{width:100%;margin-top:14px;padding:18px;background:var(--espresso);color:var(--cream);font-family:var(--f-text);font-size:11px;letter-spacing:0.4em;text-transform:uppercase;border:0;cursor:pointer;transition:background .2s}
+  form button:hover{background:var(--copper)}
+  @media(max-width:880px){.contato-grid{grid-template-columns:1fr;gap:50px}form{padding:40px 30px}}
+
+  /* FOOTER */
+  footer{background:var(--espresso);color:var(--cream);padding:80px 0 40px}
+  .foot-grid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:50px;margin-bottom:50px}
+  .foot-brand svg{width:54px;height:54px;margin-bottom:18px}
+  .foot-brand .name{font-family:var(--f-mark);font-size:14px;letter-spacing:0.22em;text-transform:uppercase;padding-left:0.22em}
+  .foot-brand .sub{font-size:9px;letter-spacing:0.5em;text-transform:uppercase;color:var(--copper-l);padding-left:0.5em;margin-top:6px;margin-bottom:18px}
+  .foot-brand p{font-family:var(--f-display);font-style:italic;font-size:18px;color:#E8DDC9;max-width:340px;line-height:1.5}
+  .foot-col h5{font-size:9px;letter-spacing:0.4em;text-transform:uppercase;color:var(--copper-l);padding-left:0.4em;margin-bottom:20px}
+  .foot-col ul{list-style:none;display:flex;flex-direction:column;gap:12px}
+  .foot-col a{font-size:13px;color:#E8DDC9;transition:color .2s}
+  .foot-col a:hover{color:var(--copper-l)}
+  .foot-bottom{padding-top:30px;border-top:0.5px solid #4A3D30;display:flex;justify-content:space-between;align-items:center;font-size:10px;letter-spacing:0.3em;text-transform:uppercase;color:var(--copper-l)}
+  @media(max-width:760px){.foot-grid{grid-template-columns:1fr;gap:40px}.foot-bottom{flex-direction:column;gap:14px;text-align:center}}
+
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-inner">
+    <a class="nav-brand" href="#topo">
+      <svg viewBox="0 0 92 92"><circle cx="46" cy="46" r="44" fill="none" stroke="#A47148" stroke-width="0.6" opacity="0.6"/><text x="46" y="62" text-anchor="middle" font-family="'Cormorant Garamond', serif" font-style="italic" font-size="56" font-weight="500" fill="#2E251D">Tf</text></svg>
+      <div>
+        <div class="name">Tálita França</div>
+        <div class="sub">Advocacia</div>
+      </div>
+    </a>
+    <button class="nav-toggle" onclick="document.getElementById('navlinks').classList.toggle('open')">☰</button>
+    <div class="nav-links" id="navlinks">
+      <a href="#areas" onclick="document.getElementById('navlinks').classList.remove('open')">Áreas</a>
+      <a href="#sobre" onclick="document.getElementById('navlinks').classList.remove('open')">Sobre</a>
+      <a href="#processo" onclick="document.getElementById('navlinks').classList.remove('open')">Processo</a>
+      <a href="#contato" onclick="document.getElementById('navlinks').classList.remove('open')">Contato</a>
+      <a class="nav-cta" href="#contato" onclick="document.getElementById('navlinks').classList.remove('open')">Conversar</a>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<header class="hero" id="topo">
+  <span class="ring r1"></span>
+  <span class="ring r2"></span>
+  <div class="container hero-grid">
+    <div>
+      <span class="eyebrow">· Advocacia · OAB/DF ·</span>
+      <h1>Direito praticado<br>com <em>técnica</em> e<br>cuidado humano.</h1>
+      <p class="lead">Atendimento jurídico em Direito Civil e Saúde Suplementar — para pessoas e famílias que precisam de uma escuta atenta e de uma defesa firme.</p>
+      <div class="hero-actions">
+        <a class="btn-primary" href="#contato">Conversar com a Tálita</a>
+        <a class="btn-ghost" href="#areas">Áreas de atuação</a>
+      </div>
+    </div>
+    <div class="hero-photo">
+      <span class="frame-deco"></span>
+      <img src="img/talita-portrait.png" alt="Dra. Tálita França">
+      <div class="badge">
+        <svg viewBox="0 0 92 92"><circle cx="46" cy="46" r="44" fill="none" stroke="#A47148" stroke-width="0.6" opacity="0.7"/><text x="46" y="62" text-anchor="middle" font-family="'Cormorant Garamond', serif" font-style="italic" font-size="56" font-weight="500" fill="#2E251D">Tf</text></svg>
+        <span>Tálita França</span>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- DIVIDER -->
+<div class="container">
+  <div class="divider"><span class="line"></span><span class="it">direito · ética · cuidado</span><span class="line"></span></div>
+</div>
+
+<!-- ÁREAS -->
+<section id="areas">
+  <div class="container">
+    <div class="sec-head">
+      <span class="eyebrow">· Áreas de atuação ·</span>
+      <h2>Onde posso<br><em>te apoiar</em></h2>
+    </div>
+    <div class="areas-grid">
+      <div class="area">
+        <span class="num">— 01</span>
+        <h3>Direito Civil</h3>
+        <p>Relações cotidianas que pedem técnica e sensibilidade. Atuação em contratos, família, sucessões, indenizações e relações de consumo.</p>
+        <ul>
+          <li>Contratos e revisão</li>
+          <li>Família, divórcio e guarda</li>
+          <li>Inventário e sucessões</li>
+          <li>Responsabilidade civil</li>
+          <li>Direito do consumidor</li>
+        </ul>
+        <a class="more" href="#contato">Falar sobre meu caso →</a>
+      </div>
+      <div class="area">
+        <span class="num">— 02</span>
+        <h3>Saúde Suplementar</h3>
+        <p>Quando o plano de saúde diz não — e existe um caminho jurídico para reverter. Atuação contra negativas, reajustes abusivos e descredenciamentos.</p>
+        <ul>
+          <li>Negativa de tratamento ou cirurgia</li>
+          <li>Liminares de urgência</li>
+          <li>Reajustes abusivos</li>
+          <li>Cobertura de medicamentos</li>
+          <li>Home care e terapias</li>
+        </ul>
+        <a class="more" href="#contato">Plano negou? Conversar →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SOBRE -->
+<section class="sobre" id="sobre">
+  <div class="container sobre-grid">
+    <div class="sobre-photo">
+      <span class="frame-deco"></span>
+      <img src="img/talita-desk.png" alt="Tálita França no escritório">
+    </div>
+    <div>
+      <span class="eyebrow">· Sobre ·</span>
+      <h2>Cada caso é uma vida — <em>não um número de processo.</em></h2>
+      <p>Sou Tálita França, advogada inscrita na OAB. Atuo há quase uma década em direito civil e em causas de saúde suplementar, com escuta atenta, técnica rigorosa e a convicção de que o melhor resultado nasce do entendimento profundo da situação humana por trás do processo.</p>
+      <p>Acredito que advogar é, antes de tudo, um ato de cuidado. Por isso, meu compromisso é manter você informada em cada etapa — em linguagem clara, com transparência sobre prazos, custos e probabilidades.</p>
+      <div class="stats">
+        <div class="stat"><div class="num">+9</div><div class="label">Anos de atuação</div></div>
+        <div class="stat"><div class="num">350+</div><div class="label">Casos conduzidos</div></div>
+        <div class="stat"><div class="num">2</div><div class="label">Áreas de foco</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESSO -->
+<section id="processo">
+  <div class="container">
+    <div class="sec-head">
+      <span class="eyebrow">· Como atendo ·</span>
+      <h2>Um caminho<br><em>claro</em>, do início ao fim</h2>
+    </div>
+    <div class="processo-grid">
+      <div class="step">
+        <span class="step-num">— 01 · Escuta</span>
+        <h4>Conversa inicial sem pressa</h4>
+        <p>Entender o que aconteceu, ouvir os documentos e identificar o que é urgente. Esta primeira conversa é gratuita e dura o tempo necessário.</p>
+        <div class="step-line"></div>
+      </div>
+      <div class="step">
+        <span class="step-num">— 02 · Estratégia</span>
+        <h4>Plano honesto, com cenários</h4>
+        <p>Apresento os caminhos possíveis — judicial e extrajudicial — com prazos, riscos e custos. Você decide com base em informação clara.</p>
+        <div class="step-line"></div>
+      </div>
+      <div class="step">
+        <span class="step-num">— 03 · Condução</span>
+        <h4>Acompanhamento próximo</h4>
+        <p>Atualizações em linguagem simples, em cada movimentação. Você nunca fica sem saber o que está acontecendo no seu processo.</p>
+        <div class="step-line"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DEPOIMENTO -->
+<section class="testi">
+  <div class="container">
+    <div class="quote-mark">"</div>
+    <blockquote>A Dra. Tálita conduziu minha causa com <em>seriedade e humanidade</em> — algo raro de se encontrar. Conseguimos a liminar em 48 horas e fui ouvida em cada etapa.</blockquote>
+    <div class="who">
+      <div class="who-line"></div>
+      <div class="who-name">M. R.</div>
+      <div class="who-role">Cliente · Saúde Suplementar</div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTATO -->
+<section class="contato" id="contato">
+  <div class="container contato-grid">
+    <div class="contato-info">
+      <span class="eyebrow">· Contato ·</span>
+      <h2>Conte-me o que<br>está acontecendo —<br><em>sigilo absoluto.</em></h2>
+      <p>Atendimento presencial em Brasília e remoto para todo o Brasil. Você recebe um retorno em até 24 horas úteis.</p>
+      <ul class="contato-list">
+        <li><span class="ll">E-mail</span><span class="vv">contato@talitafranca.adv.br</span></li>
+        <li><span class="ll">WhatsApp</span><span class="vv">+55 (61) 9 9999·0000</span></li>
+        <li><span class="ll">Endereço</span><span class="vv">Brasília — DF</span></li>
+        <li><span class="ll">Atendimento</span><span class="vv">Seg · Sex — 09h às 18h</span></li>
+      </ul>
+    </div>
+    <form onsubmit="event.preventDefault();this.querySelector('button').textContent='✓ Mensagem enviada';setTimeout(()=>{this.reset();this.querySelector('button').textContent='Enviar mensagem'},2400)">
+      <div class="field"><label>Nome</label><input type="text" required placeholder="Como devo te chamar?"></div>
+      <div class="field"><label>E-mail</label><input type="email" required placeholder="seu@email.com"></div>
+      <div class="field"><label>WhatsApp</label><input type="tel" placeholder="(00) 0 0000·0000"></div>
+      <div class="field"><label>Resumo do caso</label><textarea required placeholder="Em poucas linhas, o que aconteceu?"></textarea></div>
+      <button type="submit">Enviar mensagem</button>
+    </form>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <svg viewBox="0 0 92 92"><circle cx="46" cy="46" r="44" fill="none" stroke="#C9A877" stroke-width="0.6" opacity="0.7"/><text x="46" y="62" text-anchor="middle" font-family="'Cormorant Garamond', serif" font-style="italic" font-size="56" font-weight="500" fill="#FBF6EE">Tf</text></svg>
+        <div class="name">Tálita França</div>
+        <div class="sub">Advocacia</div>
+        <p>Direito civil e saúde suplementar — com escuta atenta e técnica rigorosa.</p>
+      </div>
+      <div class="foot-col">
+        <h5>Navegar</h5>
+        <ul>
+          <li><a href="#areas">Áreas</a></li>
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#processo">Processo</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h5>Contato</h5>
+        <ul>
+          <li><a href="mailto:contato@talitafranca.adv.br">contato@talitafranca.adv.br</a></li>
+          <li><a href="#">+55 (61) 9 9999·0000</a></li>
+          <li><a href="#">Instagram</a></li>
+          <li><a href="#">LinkedIn</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© MMXXVI · Tálita França · Advocacia</span>
+      <span>Brasília — Distrito Federal</span>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
